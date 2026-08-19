@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let fruits = ["Apple","Orange","Kiwi","PineApple"];
+        // Array methods
+        // 1.Map
+        let upper = fruits.map(fruits=>fruits.toUpperCase());
+        console.log(upper);
+
+        // 2.Filter
+        let checkfruits=fruits.filter(fruits=>fruits.includes("Apple"));
+        console.log(checkfruits);//Kiwi
+
+        // 3.find
+        let found = fruits.find(f => f === "Apple");
+        console.log(found);
+
+        // 4.some
+        let some = fruits.some(fr => fr === "Apple");
+        console.log(some);
+
+        // 5.every
+        let every = fruits.every(fru => fru.length>2);
+        console.log(every);
+    </script>
+
+    
+</body>
+</html>
